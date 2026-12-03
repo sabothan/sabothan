@@ -1,10 +1,11 @@
-- 👋 Hi, I’m @sabothan
-- 👀 I’m interested in coding, robotics and medical technology
-- 🌱 I’m currently learning Python and Github
-- 💞️ I’m looking to collaborate on software development
-- 📫 How to reach me: Github
+# Jonathan Seeber
 
-<!---
-sabothan/sabothan is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Engineer from Munich (two M.Sc. degrees, TUM) who enjoys connecting systems:
+Python, PostgreSQL, CI/CD, and industrial interfaces such as OPC UA and IEC 61131-3.
+
+- **Currently building:** [calcolione](https://github.com/sabothan/calcolione), a terminal app for
+  practising physics and math word problems with unit-aware answer checking (prototype).
+- **Professional work:** R&D software engineering at Ebenbuild (medtech, 2023-2026),
+  kept in a private GitLab, so it doesn't show up here.
+
+[LinkedIn](https://www.linkedin.com/in/jonathan-seeber-4a2949186)
